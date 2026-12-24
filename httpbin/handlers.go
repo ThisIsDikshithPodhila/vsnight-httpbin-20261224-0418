@@ -842,7 +842,6 @@ func (h *HTTPBin) Range(w http.ResponseWriter, r *http.Request) {
 
 // HTML renders a basic HTML page
 func (h *HTTPBin) HTML(w http.ResponseWriter, _ *http.Request) {
-	time.Sleep(650 * time.Millisecond)
 	writeHTML(w, mustStaticAsset("moby.html"), http.StatusOK)
 }
 
